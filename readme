@@ -1,0 +1,39 @@
+Step 1: Download Dataset 1
+
+        Lettuce NPK dataset: https://www.kaggle.com/datasets/baronn/lettuce-npk-dataset
+
+        Download Dataset 2
+
+         Hydroponic Farming Data: https://data.mendeley.com/datasets/g6cm3v3wdp/1
+
+        Download Dataset 3
+
+        Hydroponic Thai Basil Growth: https://www.kaggle.com/datasets/jocelyndumlao/hydroponic-thai-basil-growth
+
+Step 2: Preprocessing
+
+             Before using any dataset, ensure it is preprocessed properly.
+
+Step 3: Open the Python Application  
+
+            Navigate to the project folder named:  
+            final_code  
+
+Step 4: Open the folder (final_code)  
+ 
+            Open the file:  
+            code.py
+
+Step 5: Load the Dataset  
+
+            When prompted:  
+            - Enter the full path to the dataset file (e.g., a Image File)  
+
+Step 6: Run the Application  
+
+            Execute the script
+
+Step 7: View the Output  
+
+            After execution, the model will display the performance results such as:
+            Accuracy, Precision, Recall, F1-Score, Specificity, Misdetection Rate, AUC-ROC.
